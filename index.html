@@ -1,0 +1,1273 @@
+const questions = [
+  // --- 1-партия (1–10) ---
+  {
+    id: 1,
+    question: "How difficult is a storyboard to create according to the lecture?",
+    options: [
+      "Easy to create",
+      "Impossible without coding",
+      "As difficult as full deployment",
+      "Only feasible after release"
+    ],
+    answer: "Easy to create"
+  },
+  {
+    id: 2,
+    question: "What does an analyst typically do in a passive storyboard?",
+    options: [
+      "Run production transactions without explanation",
+      "Let the storyboard autonomously process all input",
+      "Ask the user to compile the application",
+      "Walk the user through what happens after each action"
+    ],
+    answer: "Walk the user through what happens after each action"
+  },
+  {
+    id: 3,
+    question: "What distinguishes an active storyboard from a purely static sequence?",
+    options: [
+      "It must be handwritten",
+      "It always requires production code",
+      "It cannot show behavior",
+      "It is animated or automated"
+    ],
+    answer: "It is animated or automated"
+  },
+  {
+    id: 4,
+    question: "How do managers use storyboards?",
+    options: [
+      "To automate payroll calculations",
+      "To configure hardware drivers",
+      "To plan and follow up analysis and design work",
+      "To replace all project scheduling"
+    ],
+    answer: "To plan and follow up analysis and design work"
+  },
+  {
+    id: 5,
+    question: "When does a storyboard describe how a system is intended to work?",
+    options: [
+      "Only after release",
+      "Before the fact",
+      "Only after retirement",
+      "Only during incident recovery"
+    ],
+    answer: "Before the fact"
+  },
+  {
+    id: 6,
+    question: "Who uses storyboards to design and prototype the user interface?",
+    options: [
+      "Warehouse clerks",
+      "User-interface designers",
+      "Recruitment agencies",
+      "Tax inspectors"
+    ],
+    answer: "User-interface designers"
+  },
+  {
+    id: 7,
+    question: "What gap does storyboarding help bridge?",
+    options: [
+      "The gap between hardware components",
+      "The gap between the user and the developer",
+      "The gap between two database tables",
+      "The gap between two programming languages"
+    ],
+    answer: "The gap between the user and the developer"
+  },
+  {
+    id: 8,
+    question: "What flexibility did the accountant request for the initialized year?",
+    options: [
+      "A permanently read-only value",
+      "The ability to overwrite it if necessary",
+      "Automatic deletion after entry",
+      "No possibility of editing it"
+    ],
+    answer: "The ability to overwrite it if necessary"
+  },
+  {
+    id: 9,
+    question: "What does a storyboard tell?",
+    options: [
+      "Every possible technical requirement",
+      "A final testing report",
+      "The entire history of a company",
+      "A specific story"
+    ],
+    answer: "A specific story"
+  },
+  {
+    id: 10,
+    question: "What is the goal of an interactive storyboard?",
+    options: [
+      "To show only static text",
+      "To replace all design decisions with code",
+      "To let users experience the system as realistically as practical",
+      "To prevent user interaction"
+    ],
+    answer: "To let users experience the system as realistically as practical"
+  },
+
+  // --- 2-партия (11–20) ---
+  {
+    id: 11,
+    question: "How does the lecture characterize the human-to-machine interface area?",
+    options: [
+      "Always unchanging",
+      "Unrelated to user opinions",
+      "Highly volatile",
+      "Fully standardized for every user"
+    ],
+    answer: "Highly volatile"
+  },
+  {
+    id: 12,
+    question: "Which interaction is included in a storyboard?",
+    options: [
+      "Interaction only between servers",
+      "Interaction only between databases",
+      "Interaction between system users and the system",
+      "Interaction only between programmers"
+    ],
+    answer: "Interaction between system users and the system"
+  },
+  {
+    id: 13,
+    question: "Which tool is mentioned as a way to create active storyboards?",
+    options: [
+      "A packet analyzer",
+      "A source-code formatter",
+      "An animation tool",
+      "A database normalization tool"
+    ],
+    answer: "An animation tool"
+  },
+  {
+    id: 14,
+    question: "Which experts have promoted storyboarding for years?",
+    options: [
+      "Network engineers only",
+      "Human factors experts",
+      "Database administrators only",
+      "Financial auditors only"
+    ],
+    answer: "Human factors experts"
+  },
+  {
+    id: 15,
+    question: "What is a central purpose of storyboarding?",
+    options: [
+      "To publish a finished application",
+      "To gain an early user reaction to proposed application concepts",
+      "To calculate production costs precisely",
+      "To certify the security of a system"
+    ],
+    answer: "To gain an early user reaction to proposed application concepts"
+  },
+  {
+    id: 16,
+    question: "How is the boundary between advanced storyboards and early prototypes described?",
+    options: [
+      "Completely fixed",
+      "Always legally regulated",
+      "Defined by a single programming language",
+      "Fuzzy"
+    ],
+    answer: "Fuzzy"
+  },
+  {
+    id: 17,
+    question: "Which activity can capture ideas before they are documented in a storyboard?",
+    options: [
+      "Brainstorming",
+      "Database indexing",
+      "Code compilation",
+      "Server deployment"
+    ],
+    answer: "Brainstorming"
+  },
+  {
+    id: 18,
+    question: "What does the who element define?",
+    options: [
+      "The sequence of system events",
+      "The players or users of the system",
+      "The cost of each screen",
+      "The detailed state transitions"
+    ],
+    answer: "The players or users of the system"
+  },
+  {
+    id: 19,
+    question: "Which unconventional medium is explicitly listed for active storyboards?",
+    options: [
+      "A spreadsheet formula",
+      "A database backup",
+      "A homemade movie",
+      "A network cable"
+    ],
+    answer: "A homemade movie"
+  },
+  {
+    id: 20,
+    question: "What is required for an interactive storyboard?",
+    options: [
+      "A printed user manual only",
+      "User participation",
+      "A fully deployed production database",
+      "A completed commercial release"
+    ],
+    answer: "User participation"
+  },
+
+  // --- 3-партия (21–30) ---
+  {
+    id: 21,
+    question: "What term describes players that interact with the solution system?",
+    options: [
+      "Indexes",
+      "Actors",
+      "Transactions",
+      "Compilers"
+    ],
+    answer: "Actors"
+  },
+  {
+    id: 22,
+    question: "What is recommended whenever possible?",
+    options: [
+      "Use only final software code",
+      "Avoid all user feedback",
+      "Make the storyboard interactive",
+      "Never modify the storyboard"
+    ],
+    answer: "Make the storyboard interactive"
+  },
+  {
+    id: 23,
+    question: "Which trio represents the essential elements of a user-based storyboard?",
+    options: [
+      "When, where, and cost",
+      "Who, what, and how",
+      "Server, router, and switch",
+      "Input, budget, and salary"
+    ],
+    answer: "Who, what, and how"
+  },
+  {
+    id: 24,
+    question: "Which physical participant can be included among the actors?",
+    options: [
+      "A design color",
+      "A device",
+      "A salary report",
+      "A release date"
+    ],
+    answer: "A device"
+  },
+  {
+    id: 25,
+    question: "Which other technique can help capture storyboard ideas?",
+    options: [
+      "Penetration testing",
+      "Code minification",
+      "Interviewing",
+      "Load balancing"
+    ],
+    answer: "Interviewing"
+  },
+  {
+    id: 26,
+    question: "Which physical control is mentioned as an input or output device?",
+    options: [
+      "Buttons",
+      "Backup tapes only",
+      "Power cables only",
+      "Hard-drive platters"
+    ],
+    answer: "Buttons"
+  },
+  {
+    id: 27,
+    question: "What typically causes storyboard maintenance burdens?",
+    options: [
+      "Users never change their opinions",
+      "Hardware is never updated",
+      "All designs remain permanently fixed",
+      "User interfaces change over time"
+    ],
+    answer: "User interfaces change over time"
+  },
+  {
+    id: 28,
+    question: "How far can an advanced interactive storyboard be developed?",
+    options: [
+      "Only to a final production release",
+      "To the point of throwaway code",
+      "Only to a title slide",
+      "Only to a requirements checklist"
+    ],
+    answer: "To the point of throwaway code"
+  },
+  {
+    id: 29,
+    question: "How many main storyboard types are listed in the lecture?",
+    options: [
+      "Two",
+      "Three",
+      "Five",
+      "Four"
+    ],
+    answer: "Three"
+  },
+  {
+    id: 30,
+    question: "Which other artifact can serve as an interactive storyboard?",
+    options: [
+      "A static project budget",
+      "A paper equipment list",
+      "An unmodified lecture transcript",
+      "A simulation"
+    ],
+    answer: "A simulation"
+  },
+
+  // --- 4-партия (31–40) ---
+  {
+    id: 31,
+    question: "Which category from the feature list relates to user actions?",
+    options: [
+      "Employee Scheduling",
+      "Payroll Processing",
+      "User Interaction",
+      "Inventory Valuation"
+    ],
+    answer: "User Interaction"
+  },
+  {
+    id: 32,
+    question: "What is the goal of a pattern library?",
+    options: [
+      "Provide well-designed patterns for consistent, efficient interfaces",
+      "Remove all interface documentation",
+      "Require every screen to use unrelated layouts",
+      "Prevent designers from reusing structures"
+    ],
+    answer: "Provide well-designed patterns for consistent, efficient interfaces"
+  },
+  {
+    id: 33,
+    question: "What does component reusability mean?",
+    options: [
+      "Changing its appearance for every page",
+      "Restricting it to one prototype",
+      "Removing it after its first use",
+      "Using a component across projects without redesigning it each time"
+    ],
+    answer: "Using a component across projects without redesigning it each time"
+  },
+  {
+    id: 34,
+    question: "How do design systems support scalability?",
+    options: [
+      "They allow updates without extensive redesign",
+      "They require complete redesign for every change",
+      "They limit products to a single screen",
+      "They prohibit updating shared elements"
+    ],
+    answer: "They allow updates without extensive redesign"
+  },
+  {
+    id: 35,
+    question: "Which problem can a shared design system help prevent?",
+    options: [
+      "Collaboration across design teams",
+      "Different team members designing the same component twice",
+      "Shared reuse of tested components",
+      "Consistent visual rules"
+    ],
+    answer: "Different team members designing the same component twice"
+  },
+  {
+    id: 36,
+    question: "What does transparency allow developers to do?",
+    options: [
+      "Avoid communicating with the design team entirely",
+      "Replace UI components with handwritten notes",
+      "Change brand rules independently on each page",
+      "Use design system components without reinterpreting design decisions"
+    ],
+    answer: "Use design system components without reinterpreting design decisions"
+  },
+  {
+    id: 37,
+    question: "Which Atomic Design level is the most tangible to users?",
+    options: [
+      "Design tokens",
+      "Pages",
+      "Molecules",
+      "Atoms"
+    ],
+    answer: "Pages"
+  },
+  {
+    id: 38,
+    question: "Which example of a template appears in the lecture?",
+    options: [
+      "Standalone button color",
+      "Individual icon asset",
+      "HTML wireframe",
+      "Single typography token"
+    ],
+    answer: "HTML wireframe"
+  },
+  {
+    id: 39,
+    question: "Which activity can contribute to the creation of effective UI components?",
+    options: [
+      "Eliminating design guidelines",
+      "Ignoring user needs",
+      "Accessibility evaluation",
+      "Avoiding performance testing"
+    ],
+    answer: "Accessibility evaluation"
+  },
+  {
+    id: 40,
+    question: "Which category from the feature list relates to overall application structure?",
+    options: [
+      "Content grammar",
+      "Component modularity",
+      "Brand promise",
+      "App Architecture"
+    ],
+    answer: "App Architecture"
+  },
+
+  // --- 5-партия (41–50) ---
+  {
+    id: 41,
+    question: "How can a marketer benefit from a design system?",
+    options: [
+      "Replace product documentation with logs",
+      "Find brand imagery and content guidelines",
+      "Configure database indexes",
+      "Debug application source code"
+    ],
+    answer: "Find brand imagery and content guidelines"
+  },
+  {
+    id: 42,
+    question: "How do design systems encourage teamwork?",
+    options: [
+      "Designers and developers avoid collaboration",
+      "Designers and developers co-create shared resources",
+      "Every contributor maintains conflicting rules",
+      "Only marketers can define UI behavior"
+    ],
+    answer: "Designers and developers co-create shared resources"
+  },
+  {
+    id: 43,
+    question: "What does component modularity mean?",
+    options: [
+      "Using components only as static images",
+      "Combining components to create a new component",
+      "Making components impossible to combine",
+      "Keeping every component in a separate application"
+    ],
+    answer: "Combining components to create a new component"
+  },
+  {
+    id: 44,
+    question: "How do organisms affect a website?",
+    options: [
+      "They shape appearance and functionality",
+      "They serve only as company documents",
+      "They replace all page templates",
+      "They eliminate the need for interaction"
+    ],
+    answer: "They shape appearance and functionality"
+  },
+  {
+    id: 45,
+    question: "Why is a single source of truth particularly valuable in large projects?",
+    options: [
+      "Only one person may contribute to the product",
+      "All design changes become impossible",
+      "Every team must invent its own components",
+      "Multiple teams can follow the same design information"
+    ],
+    answer: "Multiple teams can follow the same design information"
+  },
+  {
+    id: 46,
+    question: "Which items can appear in the resources section?",
+    options: [
+      "Only shipping receipts",
+      "Only user passwords",
+      "Only finished invoices",
+      "Tools, plug-ins, UI kits, and tutorials"
+    ],
+    answer: "Tools, plug-ins, UI kits, and tutorials"
+  },
+  {
+    id: 47,
+    question: "What is a design system intended to support across products and platforms?",
+    options: [
+      "A consistent user experience",
+      "Independent rules for every designer",
+      "Unrelated interface behaviors",
+      "Different branding on every screen"
+    ],
+    answer: "A consistent user experience"
+  },
+  {
+    id: 48,
+    question: "What forms an organism in Atomic Design?",
+    options: [
+      "Only standalone design tokens",
+      "Groups of molecules",
+      "Only brand promises",
+      "Only finished pages"
+    ],
+    answer: "Groups of molecules"
+  },
+  {
+    id: 49,
+    question: "What should developers use instead of hardcoding a shared color value?",
+    options: [
+      "A different random color on each page",
+      "An unrelated component name",
+      "A screenshot of the color palette",
+      "The corresponding design token"
+    ],
+    answer: "The corresponding design token"
+  },
+  {
+    id: 50,
+    question: "What are elements in the design system principles?",
+    options: [
+      "Only financial documents",
+      "Only project milestones",
+      "Functional components reflecting brand identity and guidelines",
+      "Only employee directories"
+    ],
+    answer: "Functional components reflecting brand identity and guidelines"
+  },
+
+  // --- 6-партия (51–60) ---
+  {
+    id: 51,
+    question: "Which example illustrates component modularity?",
+    options: [
+      "Exporting a payroll report",
+      "Changing a company slogan",
+      "Combining a card and button into a card with a button",
+      "Archiving an old project plan"
+    ],
+    answer: "Combining a card and button into a card with a button"
+  },
+  {
+    id: 52,
+    question: "Which is an example of a UI component?",
+    options: [
+      "Project budget",
+      "Button",
+      "Customer contract",
+      "Brand mission statement"
+    ],
+    answer: "Button"
+  },
+  {
+    id: 53,
+    question: "What does single source of truth mean for designers?",
+    options: [
+      "A central reference for creating and updating designs",
+      "A separate undocumented rule set per person",
+      "A requirement to design without shared resources",
+      "A single screen that cannot be edited"
+    ],
+    answer: "A central reference for creating and updating designs"
+  },
+  {
+    id: 54,
+    question: "What does a design system provide to product teams?",
+    options: [
+      "Only printed advertising materials",
+      "Only server monitoring dashboards",
+      "Only a list of employee names",
+      "Resources, guidelines, and a shared language"
+    ],
+    answer: "Resources, guidelines, and a shared language"
+  },
+  {
+    id: 55,
+    question: "Which sequence correctly orders Atomic Design levels?",
+    options: [
+      "Organisms, templates, atoms, pages, molecules",
+      "Atoms, molecules, organisms, templates, pages",
+      "Pages, atoms, templates, molecules, organisms",
+      "Molecules, pages, atoms, organisms, templates"
+    ],
+    answer: "Atoms, molecules, organisms, templates, pages"
+  },
+  {
+    id: 56,
+    question: "What is the components section of a design system?",
+    options: [
+      "A database of user passwords",
+      "A library of reusable UI elements represented visually and in code",
+      "A collection of company invoices",
+      "A list of competitor advertisements"
+    ],
+    answer: "A library of reusable UI elements represented visually and in code"
+  },
+  {
+    id: 57,
+    question: "What are pages in Atomic Design?",
+    options: [
+      "Only reusable navigation icons",
+      "Specific instances of templates",
+      "Single design tokens",
+      "Standalone atoms"
+    ],
+    answer: "Specific instances of templates"
+  },
+  {
+    id: 58,
+    question: "Which is another example of an atom?",
+    options: [
+      "Page template",
+      "Finished website page",
+      "Color palette",
+      "Header organism"
+    ],
+    answer: "Color palette"
+  },
+  {
+    id: 59,
+    question: "What is an example of an organism described in the lecture?",
+    options: [
+      "A spacing token",
+      "A single color value",
+      "An isolated font setting",
+      "A header combining logo, search, and navigation"
+    ],
+    answer: "A header combining logo, search, and navigation"
+  },
+  {
+    id: 60,
+    question: "What is a design system?",
+    options: [
+      "A collection of unrelated page screenshots",
+      "A collection of reusable components, assets, and usage rules",
+      "A schedule of marketing campaigns",
+      "A database containing only customer records"
+    ],
+    answer: "A collection of reusable components, assets, and usage rules"
+  },
+
+  // --- 7-партия (61–70) ---
+  {
+    id: 61,
+    question: "How do design tokens support development?",
+    options: [
+      "They prevent UI updates",
+      "They replace all HTML pages",
+      "They translate shared visual values into code",
+      "They remove the need for CSS",
+      "They store customer credentials"
+    ],
+    answer: "They translate shared visual values into code"
+  },
+  {
+    id: 62,
+    question: "Which principle provides structure for arranging elements consistently?",
+    options: [
+      "Billing",
+      "Procurement",
+      "Shipping",
+      "Payroll",
+      "Patterns"
+    ],
+    answer: "Patterns"
+  },
+  {
+    id: 63,
+    question: "What does transparency improve in design-system use?",
+    options: [
+      "Designers must hide their specifications",
+      "Developers must guess visual values",
+      "All interfaces must be publicly accessible",
+      "Developers can use documented components without interpreting every design decision",
+      "Components are available to only one person"
+    ],
+    answer: "Developers can use documented components without interpreting every design decision"
+  },
+  {
+    id: 64,
+    question: "Which combination illustrates modularity?",
+    options: [
+      "A server connected to payroll",
+      "A font removed from the system",
+      "A card combined with a button",
+      "A user account deleted from a page",
+      "A logo replaced by an invoice"
+    ],
+    answer: "A card combined with a button"
+  },
+  {
+    id: 65,
+    question: "Which is another example of a UI component?",
+    options: [
+      "A shipping container",
+      "A data table",
+      "A firewall policy",
+      "A tax declaration",
+      "A recruitment plan"
+    ],
+    answer: "A data table"
+  },
+  {
+    id: 66,
+    question: "Which sequence correctly follows Atomic Design from smallest to largest?",
+    options: [
+      "Pages, atoms, templates, molecules, organisms",
+      "Templates, organisms, pages, atoms, molecules",
+      "Molecules, pages, atoms, organisms, templates",
+      "Organisms, templates, atoms, pages, molecules",
+      "Atoms, molecules, organisms, templates, pages"
+    ],
+    answer: "Atoms, molecules, organisms, templates, pages"
+  },
+  {
+    id: 67,
+    question: "Which interface element is given as a molecular example in the lecture?",
+    options: [
+      "A full page template",
+      "A final product page",
+      "An input field",
+      "An entire application shell",
+      "A complete website"
+    ],
+    answer: "An input field"
+  },
+  {
+    id: 68,
+    question: "Which learning material may be included in design-system resources?",
+    options: [
+      "Private payroll records",
+      "Firewall logs",
+      "Purchase receipts",
+      "Shipment invoices",
+      "Video tutorials"
+    ],
+    answer: "Video tutorials"
+  },
+  {
+    id: 69,
+    question: "What may be needed if final pages reveal design problems?",
+    options: [
+      "Delete all design guidelines permanently",
+      "Stop all interface testing",
+      "Replace every page with an invoice",
+      "Revisit and improve earlier UI elements",
+      "Ignore functional inconsistencies"
+    ],
+    answer: "Revisit and improve earlier UI elements"
+  },
+  {
+    id: 70,
+    question: "Where might the same call-to-action button be reused?",
+    options: [
+      "Only inside a database server",
+      "Only in backup archives",
+      "Only in developer contracts",
+      "Only in printed receipts",
+      "On a contact form and a landing page"
+    ],
+    answer: "On a contact form and a landing page"
+  },
+
+  // --- 8-партия (71–80) ---
+  {
+    id: 71,
+    question: "What is a UI component?",
+    options: [
+      "A physical computer part",
+      "A server operating system",
+      "An entire company strategy",
+      "A reusable modular interface element",
+      "A marketing sales target"
+    ],
+    answer: "A reusable modular interface element"
+  },
+  {
+    id: 72,
+    question: "What are molecules in Atomic Design?",
+    options: [
+      "Unrelated brand promises",
+      "Combinations of atomic interface elements",
+      "Final instances of complete templates",
+      "Entire finished products",
+      "Only high-level page structures"
+    ],
+    answer: "Combinations of atomic interface elements"
+  },
+  {
+    id: 73,
+    question: "Which listed feature is associated with interface images?",
+    options: [
+      "Invoices and Receipts",
+      "Shipments and Returns",
+      "Icons and Images",
+      "Salaries and Bonuses",
+      "Taxes and Fees"
+    ],
+    answer: "Icons and Images"
+  },
+  {
+    id: 74,
+    question: "Which listed feature can organize alternative visual appearances?",
+    options: [
+      "Themes",
+      "Salary Grades",
+      "Purchase Orders",
+      "Freight Bills",
+      "Tax Tables"
+    ],
+    answer: "Themes"
+  },
+  {
+    id: 75,
+    question: "Which principle defines aesthetic choices such as typography and logos?",
+    options: [
+      "Financial accounting",
+      "Inventory management",
+      "Brand identity",
+      "Server virtualization",
+      "Database normalization"
+    ],
+    answer: "Brand identity"
+  },
+  {
+    id: 76,
+    question: "Which is an example of an atom from the lecture?",
+    options: [
+      "A complete site header",
+      "A font",
+      "A full dashboard layout",
+      "A completed checkout page",
+      "A page template"
+    ],
+    answer: "A font"
+  },
+  {
+    id: 77,
+    question: "What does scalability become especially important for?",
+    options: [
+      "A growing and increasingly complex product",
+      "Only employee payroll",
+      "Only network cabling",
+      "Only printed advertising",
+      "A product that never changes"
+    ],
+    answer: "A growing and increasingly complex product"
+  },
+  {
+    id: 78,
+    question: "Which listed feature concerns the look of the interface?",
+    options: [
+      "Payroll Management",
+      "Network Billing",
+      "Inventory Auditing",
+      "Visual Design",
+      "Cash Flow"
+    ],
+    answer: "Visual Design"
+  },
+  {
+    id: 79,
+    question: "What are atoms in Atomic Design?",
+    options: [
+      "Only full navigation headers",
+      "Complete published websites",
+      "Foundational interface elements",
+      "Only finished page layouts",
+      "Only assembled templates"
+    ],
+    answer: "Foundational interface elements"
+  },
+  {
+    id: 80,
+    question: "What is a pattern library?",
+    options: [
+      "A list of hardware devices",
+      "A collection of reusable interface design patterns",
+      "A collection of unrelated photographs",
+      "A library of product invoices",
+      "A database of employee records"
+    ],
+    answer: "A collection of reusable interface design patterns"
+  },
+
+  // --- 9-партия (81–90) ---
+  {
+    id: 81,
+    question: "What does component modularity mean?",
+    options: [
+      "Components cannot be edited",
+      "Components can be combined to build other components",
+      "Components cannot contain buttons",
+      "Components must remain isolated",
+      "Components work only on mobile"
+    ],
+    answer: "Components can be combined to build other components"
+  },
+  {
+    id: 82,
+    question: "Which category includes color and typography guidelines?",
+    options: [
+      "Payroll",
+      "Foundations",
+      "User accounts",
+      "Release schedules",
+      "Network security"
+    ],
+    answer: "Foundations"
+  },
+  {
+    id: 83,
+    question: "Which is another typical design token category?",
+    options: [
+      "Spacing",
+      "Shipment tracking",
+      "Payroll deductions",
+      "Customer payment history",
+      "Database records"
+    ],
+    answer: "Spacing"
+  },
+  {
+    id: 84,
+    question: "Which value can be represented by a design token?",
+    options: [
+      "Employee ID",
+      "Product inventory count",
+      "Order number",
+      "Customer age",
+      "Color"
+    ],
+    answer: "Color"
+  },
+  {
+    id: 85,
+    question: "What helps teams craft UI components that work together?",
+    options: [
+      "Only marketing slogans",
+      "Only product pricing",
+      "User research, performance testing, and accessibility evaluation",
+      "Only personal color preferences",
+      "Only server location"
+    ],
+    answer: "User research, performance testing, and accessibility evaluation"
+  },
+  {
+    id: 86,
+    question: "Which combination can form a header organism?",
+    options: [
+      "A single font size and a color token",
+      "A salary record and a contract",
+      "A server and a database backup",
+      "Logo, search field, and main navigation",
+      "A tax table and an invoice"
+    ],
+    answer: "Logo, search field, and main navigation"
+  },
+  {
+    id: 87,
+    question: "Why are patterns important in web design?",
+    options: [
+      "They force every screen to be unique",
+      "They define employee salaries",
+      "They maintain consistent logic and structure",
+      "They remove the need for navigation",
+      "They replace all visual elements"
+    ],
+    answer: "They maintain consistent logic and structure"
+  },
+  {
+    id: 88,
+    question: "What can content guidelines say about word choice?",
+    options: [
+      "Which employees should be promoted",
+      "Which servers should be replaced",
+      "Which words should or should not be used",
+      "Which products should be shipped",
+      "Which database should be deleted"
+    ],
+    answer: "Which words should or should not be used"
+  },
+  {
+    id: 89,
+    question: "Which is another common UI pattern?",
+    options: [
+      "A network firewall",
+      "A warehouse receipt",
+      "A product warranty",
+      "A data input form",
+      "A printed employee badge"
+    ],
+    answer: "A data input form"
+  },
+  {
+    id: 90,
+    question: "Why are explicit guidelines helpful for new designers?",
+    options: [
+      "They support onboarding and consistent interface decisions",
+      "They eliminate access to shared resources",
+      "They make visual rules secret",
+      "They require designers to guess component behavior",
+      "They prevent teamwork"
+    ],
+    answer: "They support onboarding and consistent interface decisions"
+  },
+
+  // --- 10-партия (91–100) ---
+  {
+    id: 91,
+    question: "Which two resources can be found within a design system?",
+    options: [
+      "A database and an operating system",
+      "A sales report and a contract",
+      "A firewall and a router",
+      "A payroll system and a calendar",
+      "A style guide and a pattern library"
+    ],
+    answer: "A style guide and a pattern library"
+  },
+  {
+    id: 92,
+    question: "What do organisms influence?",
+    options: [
+      "Only employee attendance",
+      "Only network billing",
+      "Only company tax obligations",
+      "The appearance and functionality of the interface",
+      "Only warehouse capacity"
+    ],
+    answer: "The appearance and functionality of the interface"
+  },
+  {
+    id: 93,
+    question: "What shared language can designers and developers establish?",
+    options: [
+      "Only shipping terminology",
+      "Only legal terminology",
+      "Visual and functional terminology",
+      "Only human resources terminology",
+      "Only accounting terminology"
+    ],
+    answer: "Visual and functional terminology"
+  },
+  {
+    id: 94,
+    question: "Which foundation concerns photographs and illustrations?",
+    options: [
+      "Imagery guidelines",
+      "Database indexes",
+      "Purchase orders",
+      "Authentication logs",
+      "Build scripts"
+    ],
+    answer: "Imagery guidelines"
+  },
+  {
+    id: 95,
+    question: "How does a design system help designers create prototypes?",
+    options: [
+      "By automatically hiring designers",
+      "By removing the need for interfaces",
+      "By generating financial forecasts",
+      "By disabling design changes",
+      "By offering ready-made UI components"
+    ],
+    answer: "By offering ready-made UI components"
+  },
+  {
+    id: 96,
+    question: "How are components commonly represented in a design system?",
+    options: [
+      "Visually and through code",
+      "Only as audio recordings",
+      "Only as printed invoices",
+      "Only as financial figures",
+      "Only as handwritten notes"
+    ],
+    answer: "Visually and through code"
+  },
+  {
+    id: 97,
+    question: "Which item may appear in the resources section?",
+    options: [
+      "Employee medical files",
+      "UI kits and plug-ins",
+      "Tax audit records",
+      "Customer passwords",
+      "Bank account statements"
+    ],
+    answer: "UI kits and plug-ins"
+  },
+  {
+    id: 98,
+    question: "Which is a common UI pattern?",
+    options: [
+      "A database backup",
+      "A server rack",
+      "A navigation menu",
+      "A salary calculation",
+      "A tax invoice"
+    ],
+    answer: "A navigation menu"
+  },
+  {
+    id: 99,
+    question: "What does a design system provide to product teams?",
+    options: [
+      "Only customer invoices",
+      "Resources, guidelines, and a shared language",
+      "Only server configuration files",
+      "Only a final product logo",
+      "Only marketing budgets"
+    ],
+    answer: "Resources, guidelines, and a shared language"
+  },
+  {
+    id: 100,
+    question: "Why is a design system valuable on large projects?",
+    options: [
+      "Many teams can coordinate through shared standards",
+      "It removes the need for any communication",
+      "It prevents components from being updated",
+      "It forces all products to have different identities",
+      "It requires all teams to design independently"
+    ],
+    answer: "Many teams can coordinate through shared standards"
+  },
+
+  // --- 11-партия (101–110) ---
+  {
+    id: 101,
+    question: "Which is another example of a pattern in the lecture?",
+    options: [
+      "Network switch",
+      "Annual leave schedule",
+      "Data input form",
+      "Invoice number"
+    ],
+    answer: "Data input form"
+  },
+  {
+    id: 102,
+    question: "Which is an example of a design pattern in the lecture?",
+    options: [
+      "Marketing budget",
+      "Navigation menu",
+      "Employee payslip",
+      "Server motherboard"
+    ],
+    answer: "Navigation menu"
+  },
+  {
+    id: 103,
+    question: "What does reusability enable in a design system?",
+    options: [
+      "Maintaining different button styles on every page",
+      "Sharing consistent components across projects",
+      "Discarding tested components after one use",
+      "Rebuilding each component for every prototype"
+    ],
+    answer: "Sharing consistent components across projects"
+  },
+  {
+    id: 104,
+    question: "Which principle unifies typography, spacing, colors, and logos?",
+    options: [
+      "Brand identity",
+      "Data encryption",
+      "Server deployment",
+      "User authentication"
+    ],
+    answer: "Brand identity"
+  },
+  {
+    id: 105,
+    question: "Which is identified as a foundational atom in the lecture?",
+    options: [
+      "Navigation header",
+      "Complete page",
+      "Font",
+      "Page-level template"
+    ],
+    answer: "Font"
+  },
+  {
+    id: 106,
+    question: "Which design system category covers color and typography?",
+    options: [
+      "Foundations",
+      "Pattern library",
+      "Content guidelines",
+      "App architecture"
+    ],
+    answer: "Foundations"
+  },
+  {
+    id: 107,
+    question: "What can evaluating final pages reveal?",
+    options: [
+      "Whether employee salaries are correct",
+      "Whether advertising budgets were approved",
+      "Whether the complete design system works effectively",
+      "Whether the server has enough disk space"
+    ],
+    answer: "Whether the complete design system works effectively"
+  },
+  {
+    id: 108,
+    question: "Which two resources can be found within a design system?",
+    options: [
+      "A style guide and a pattern library",
+      "A payroll sheet and an invoice archive",
+      "A server log and a backup schedule",
+      "A sales ledger and a shipping manifest"
+    ],
+    answer: "A style guide and a pattern library"
+  },
+  {
+    id: 109,
+    question: "What are molecules in Atomic Design?",
+    options: [
+      "Brand guidelines without UI elements",
+      "Final instances of templates",
+      "Combinations of atomic elements",
+      "Entire websites ready to launch"
+    ],
+    answer: "Combinations of atomic elements"
+  },
+  {
+    id: 110,
+    question: "What is included in a complete design system according to the conclusion?",
+    options: [
+      "Only a collection of finished pages",
+      "Only a folder of code backups",
+      "Only a set of logos and slogans",
+      "Foundations, components, patterns, and guidelines"
+    ],
+    answer: "Foundations, components, patterns, and guidelines"
+  }
+];
