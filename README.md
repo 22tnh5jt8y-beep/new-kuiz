@@ -1,4 +1,4 @@
-at are examples of user experience techniques that can contribute to competitive analysis?",
+
         : ["Recruiting participants, interviews and observations, focus groups, usability tests, and surveys", "Only redesigns", "Only advertising and sales", "Only website metrics"],
                 correct: 0
             },
@@ -12,16 +12,7 @@ at are examples of user experience techniques that can contribute to competitive
                 options: ["Making the choices clear and mindless", "Increasing the number of choices", "Adding more words", "Using dense paragraphs"],
                 correct: 0
             },
-            {
-                question: "What percentage of the total project budget do most organizations spend on user design activities?",
-                options: ["5%", "50%", "10%", "25%"],
-                correct: 2
-            },
-            {
-                question: "What does removing extra content make more prominent?",
-                options: ["Useful content", "Competitors", "Support tickets", "Legal action"],
-                correct: 0
-            },
+                 },
 
             
                 question: "What is key to maximizing usability ROI?",
