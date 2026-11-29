@@ -1,64 +1,5 @@
-# new-kuiz
-
-<!DOCTYPE html>
-<html lang="kk">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HCI & UX Master Quiz</title>
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col items-center justify-center p-4">
-
-    <div class="w-full max-w-3xl bg-slate-800 rounded-2xl shadow-2xl p-6 md:p-8 border border-slate-700">
-        <!-- Бас бөлім -->
-        <div class="flex justify-between items-center mb-6 pb-4 border-b border-slate-700">
-            <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">HCI & UX Quiz</h1>
-            <div id="timer" class="text-sm font-semibold bg-slate-700 px-3 py-1.5 rounded-lg text-blue-300">⏱️ 00:00</div>
-        </div>
-
-        <!-- Сұрақтар аймағы -->
-        <div id="quiz-container">
-            <div class="flex justify-between text-sm text-slate-400 mb-2">
-                <span id="question-progress">Сұрақ 1 / 75</span>
-                <span id="score-counter">Ұпай: 0</span>
-            </div>
-            
-            <div class="w-full bg-slate-700 h-2 rounded-full mb-6 overflow-hidden">
-                <div id="progress-bar" class="bg-blue-500 h-full transition-all duration-300" style="width: 0%"></div>
-            </div>
-
-            <h2 id="question-text" class="text-xl font-semibold mb-6 text-slate-100">Сұрақ жүктелуде...</h2>
-
-            <div id="options-container" class="space-y-3">
-                <!-- Жауап нұсқалары осында шығады -->
-            </div>
-        </div>
-
-        <!-- Қорытынды бет (Жасырын) -->
-        <div id="result-container" class="hidden text-center py-8">
-            <h2 class="text-3xl font-bold mb-4 text-emerald-400">Тест аяқталды! 🎉</h2>
-            <div class="bg-slate-700/50 p-6 rounded-xl max-w-md mx-auto mb-6 space-y-3 border border-slate-600">
-                <p id="final-score" class="text-xl text-slate-200 font-semibold">Итоговый балл: </p>
-                <p id="correct-count" class="text-emerald-400 font-medium">✅ Дұрыс жауаптар: 0</p>
-                <p id="incorrect-count" class="text-rose-400 font-medium">❌ Қате жауаптар: 0</p>
-                <p id="accuracy-rate" class="text-blue-300 font-medium">📊 Дәлдік: 0%</p>
-            </div>
-            <button onclick="restartQuiz()" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition-all shadow-lg">Қайта бастау</button>
-        </div>
-    </div>
-
-    <script>
-        const quizData = [
-            {
-                question: "What is included in a research plan?",
-                options: ["Only competitive analysis", "Surveys, usability tests, focus groups or interviews, and website metrics analysis", "Only interviews", "Only a budget"],
-                correct: 1
-            },
-            {
-                question: "What are examples of user experience techniques that can contribute to competitive analysis?",
-                options: ["Recruiting participants, interviews and observations, focus groups, usability tests, and surveys", "Only redesigns", "Only advertising and sales", "Only website metrics"],
+at are examples of user experience techniques that can contribute to competitive analysis?",
+        : ["Recruiting participants, interviews and observations, focus groups, usability tests, and surveys", "Only redesigns", "Only advertising and sales", "Only website metrics"],
                 correct: 0
             },
             {
@@ -81,7 +22,8 @@
                 options: ["Useful content", "Competitors", "Support tickets", "Legal action"],
                 correct: 0
             },
-            {
+
+            
                 question: "What is key to maximizing usability ROI?",
                 options: ["Early and continuous user research", "Increasing ad spend", "Writing more code", "Using complex layouts"],
                 correct: 0
